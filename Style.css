@@ -1,14 +1,17 @@
+/* Reset básico */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Corpo da página */
 body {
   font-family: Arial, sans-serif;
   background-color: #f7f7f7;
 }
 
+/* Cabeçalho */
 header {
   background-color: #333;
   color: white;
@@ -16,31 +19,43 @@ header {
   text-align: center;
 }
 
+nav {
+  margin-top: 10px;
+}
+
 nav a {
   color: white;
   margin: 0 15px;
   text-decoration: none;
+  font-weight: bold;
 }
 
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Conteúdo principal */
 main {
   padding: 30px;
 }
 
+/* Lista de produtos */
 .produtos {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
-  justify-content: center; /* centraliza o grupo de produtos */
+  justify-content: center;
 }
 
+/* Cartão de produto */
 .produto {
   background-color: white;
   border: 1px solid #ddd;
   padding: 15px;
   text-align: center;
-  width: 220px; /* aumentei um pouco para acomodar melhor */
+  width: 220px;
   cursor: pointer;
-  transition: transform 0.3s;
+  transition: transform 0.3s, box-shadow 0.3s;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -53,33 +68,36 @@ main {
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
-/* Ajuste para as imagens */
+/* Imagens dos produtos */
 .produto img {
-  width: 180px; /* largura fixa para uniformizar */
-  height: 150px; /* altura fixa para uniformizar */
-  object-fit: contain; /* mantém proporção da imagem sem distorcer */
+  width: 180px;
+  height: 150px;
+  object-fit: contain;
   margin-bottom: 10px;
   border-radius: 6px;
 }
 
-/* Ajustando títulos e subtítulos */
+/* Título do produto */
 .produto h2 {
   font-size: 18px;
   margin-bottom: 5px;
 }
 
+/* Subtítulo/marca do produto */
 .produto h3 {
   font-weight: normal;
   color: #666;
   margin-bottom: 10px;
 }
 
+/* Preço do produto */
 .produto p {
   font-weight: bold;
   font-size: 16px;
   color: #222;
 }
 
+/* Detalhes do produto */
 .detalhes {
   margin-top: 30px;
   padding: 15px;
@@ -90,8 +108,15 @@ main {
   margin-left: auto;
   margin-right: auto;
   border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
 }
 
+/* Classe para exibir os detalhes */
+.detalhes.ativo {
+  display: block;
+}
+
+/* Rodapé */
 footer {
   background-color: #333;
   color: white;
