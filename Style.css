@@ -124,3 +124,34 @@ footer {
   text-align: center;
   margin-top: 40px;
 }
+
+/* Barra de Pesquisa */
+.barra-pesquisa {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.barra-pesquisa input {
+  padding: 8px;
+  width: 250px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.barra-pesquisa button {
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-left: 8px;
+  transition: background-color 0.3s;
+}
+
+.barra-pesquisa button:hover {
+  background-color: #777;
+}

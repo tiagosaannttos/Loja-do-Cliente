@@ -12,7 +12,14 @@
       <a href="index.html">Início</a>
       <a href="produtos.html">Produtos</a>
       <a href="contato.html">Contato</a>
+      <a href="cadastrar.html">Cadastrar Produto</a>
     </nav>
+
+    <!-- Barra de pesquisa -->
+    <div class="barra-pesquisa">
+      <input type="text" placeholder="Buscar produtos..." id="campoBusca">
+      <button onclick="buscar()">Buscar</button>
+    </div>
   </header>
 
   <main>
@@ -26,5 +33,14 @@
   <footer>
     <p>&copy; 2025 Loja do Cliente. Todos os direitos reservados.</p>
   </footer>
+
+  <!-- Script de busca simples -->
+  <script>
+    function buscar() {
+      const termo = document.getElementById('campoBusca').value;
+      alert('Você buscou por: ' + termo);
+      // Aqui você pode adicionar uma lógica para redirecionar ou filtrar produtos
+    }
+  </script>
 </body>
 </html>
